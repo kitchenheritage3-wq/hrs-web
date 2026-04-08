@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HRS Web Solutions | High-Quality Websites & Mobile Apps</title>
+    <meta name="description"
+        content="We design and sell high-quality websites and mobile apps for businesses. Modern, fast, and conversion-focused design.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Local CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress" id="scroll-progress"></div>
+    </div>
+
+    <!-- Sticky Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" style="text-decoration:none; display:flex; align-items:center; z-index: 100;">
+                <img src="logo.png" alt="HRS Web Solutions" style="height: 90px; margin: -20px 0; mix-blend-mode: multiply; transform: scale(1.1); transform-origin: left center;">
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" style="color:var(--primary);">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="pricing.html">Pricing</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="why-us.html">Why Us</a></li>
+                <li><a href="contact.html" class="nav-btn">Let's Talk</a></li>
+                <li>
+                    <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="container hero-content">
+            <h1 class="fade-in">Build Your Dream Website & App With Us</h1>
+            <p class="fade-in delay-1">Professional, high-converting digital solutions to scale your business. We turn
+                your ideas into reality.</p>
+            <div class="hero-buttons fade-in delay-2">
+                <a href="contact.html" class="btn btn-primary">Get Started</a>
+                <a href="portfolio.html" class="btn btn-secondary">View Portfolio</a>
+            </div>
+        </div>
+        <div class="hero-bg-animated"></div>
+    </header>
+
+    <!-- Live Activity -->
+    <div class="live-activity">
+        <div class="activity-content">
+            <span class="pulsing-dot"></span>
+            <span class="viewer-count"><span id="live-viewers">21</span></span>
+            <span class="viewer-text">people viewing this</span>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section class="services section-padding" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <p>What we do best to grow your business</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card slide-up">
+                    <i class="fas fa-laptop-code service-icon"></i>
+                    <h3>Website Development</h3>
+                    <p>Custom, responsive, and high-performance websites tailored to your brand.</p>
+                </div>
+                <div class="service-card slide-up delay-1">
+                    <i class="fas fa-mobile-alt service-icon"></i>
+                    <h3>App Development</h3>
+                    <p>Native front-end and hybrid mobile apps that offer seamless user experiences.</p>
+                </div>
+                <div class="service-card slide-up delay-2">
+                    <i class="fas fa-paint-brush service-icon"></i>
+                    <h3>UI/UX Design</h3>
+                    <p>Beautiful, intuitive interfaces designed to maximize user engagement and trust.</p>
+                </div>
+                <div class="service-card slide-up delay-3">
+                    <i class="fas fa-headset service-icon"></i>
+                    <h3>Maintenance & Support</h3>
+                    <p>Reliable 24/7 support and ongoing maintenance to keep everything running smoothly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing section-padding bg-light" id="pricing">
+        <div class="container">
+            <div class="section-title">
+                <h2>Transparent Pricing</h2>
+                <p>Investment that guarantees premium quality</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card premium slide-up">
+                    <div class="popular-badge">Most Popular</div>
+                    <h3>Website Development</h3>
+                    <div class="price">₹15,000 – ₹40,000</div>
+                    <ul class="features">
+                        <li><i class="fas fa-check"></i> Custom Modern UI</li>
+                        <li><i class="fas fa-check"></i> Responsive Design</li>
+                        <li><i class="fas fa-check"></i> SEO Optimized</li>
+                        <li><i class="fas fa-check"></i> Fast Loading Speed</li>
+                    </ul>
+                    <a href="tel:+916390858896" class="btn btn-primary">Contact Now</a>
+                </div>
+                <div class="pricing-card slide-up delay-1">
+                    <h3>App Development</h3>
+                    <div class="price">₹50,000 – ₹1,00,000</div>
+                    <ul class="features">
+                        <li><i class="fas fa-check"></i> Android & iOS App</li>
+                        <li><i class="fas fa-check"></i> Premium UI/UX</li>
+                        <li><i class="fas fa-check"></i> Secure Backend API</li>
+                        <li><i class="fas fa-check"></i> Play Store Setup</li>
+                    </ul>
+                    <a href="tel:+916390858896" class="btn btn-outline">Contact Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio section-padding" id="portfolio">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Portfolio</h2>
+                <p>A glimpse of the premium projects we've delivered</p>
+            </div>
+            <h3 class="slide-up" style="margin-bottom:30px; margin-top:20px; font-size: 1.8rem; text-align: left;">Premium Websites</h3>
+            <div class="portfolio-grid">
+                <div class="portfolio-item slide-up" onclick="window.location.href='ecommerce-portfolio.html'" style="cursor: pointer;">
+                    <div class="portfolio-img"><img src="ecommerce.png" alt="E-Commerce Store Website"></div>
+                    <div class="portfolio-info"><h4>E-Commerce Store Website</h4><p>High-converting store UI</p></div>
+                </div>
+                <div class="portfolio-item slide-up delay-1" onclick="window.location.href='realestate-portfolio.html'" style="cursor: pointer;">
+                    <div class="portfolio-img"><img src="realestate_1.png" alt="Real Estate Website"></div>
+                    <div class="portfolio-info"><h4>Real Estate Website</h4><p>Luxury property listings</p></div>
+                </div>
+                <div class="portfolio-item slide-up delay-2" onclick="window.location.href='finance-portfolio.html'" style="cursor: pointer;">
+                    <div class="portfolio-img"><img src="finance_preview.png" alt="Finance & Corporate Website"></div>
+                    <div class="portfolio-info"><h4>Finance / Corporate Website</h4><p>Corporate trust building</p></div>
+                </div>
+                <div class="portfolio-item slide-up delay-3" onclick="window.location.href='fitness-portfolio.html'" style="cursor: pointer;">
+                    <div class="portfolio-img"><img src="fitness_1.png" alt="Fitness Website"></div>
+                    <div class="portfolio-info"><h4>Fitness / Gym Website</h4><p>Trainer profiles & schedules</p></div>
+                </div>
+                <div class="portfolio-item slide-up" onclick="window.location.href='salon-portfolio.html'" style="cursor: pointer;">
+                    <div class="portfolio-img"><img src="salon_preview.png" alt="Salon & Spa Website"></div>
+                    <div class="portfolio-info"><h4>Salon & Spa Website</h4><p>Service bookings & catalogs</p></div>
+                </div>
+            </div>
+
+            <h3 class="slide-up" style="margin-bottom:30px; margin-top:60px; font-size: 1.8rem; text-align: left;">Native Mobile Apps</h3>
+            <div class="portfolio-grid">
+                <div class="portfolio-item slide-up delay-1" onclick="window.location.href='shopping-portfolio.html'" style="cursor: pointer;">
+                    <div class="portfolio-img"><img src="shopping_1.png" alt="E-Commerce App"></div>
+                    <div class="portfolio-info"><h4>E-Commerce App</h4><p>Native shopping experience</p></div>
+                </div>
+                <div class="portfolio-item slide-up delay-2" onclick="window.location.href='fitness-portfolio.html'" style="cursor: pointer;">
+                    <div class="portfolio-img"><img src="fitness_app.png" alt="Fitness App"></div>
+                    <div class="portfolio-info"><h4>Fitness App</h4><p>Workout tracking & analytics</p></div>
+                </div>
+                <div class="portfolio-item slide-up delay-3" onclick="window.location.href='grocery-portfolio.html'" style="cursor: pointer;">
+                    <div class="portfolio-img"><img src="grocery_preview.png" alt="Grocery Delivery App"></div>
+                    <div class="portfolio-info"><h4>Grocery Delivery App</h4><p>Real-time order tracking</p></div>
+                </div>
+                <div class="portfolio-item slide-up">
+                    <div class="portfolio-img"><img src="realestate_2.png" alt="Real Estate App"></div>
+                    <div class="portfolio-info"><h4>Real Estate App</h4><p>Map views & filters</p></div>
+                </div>
+            </div>
+
+            <!-- Categories Section -->
+            <div class="portfolio-categories slide-up">
+                <div class="categories-wrapper">
+                    <!-- Website Categories -->
+                    <div class="category-col">
+                        <h4><i class="fas fa-desktop"></i> Websites We Build</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Education / Course Platform</li>
+                            <li><i class="fas fa-check"></i> Personal Portfolio</li>
+                            <li><i class="fas fa-check"></i> Salon / Spa Booking</li>
+                            <li><i class="fas fa-check"></i> Medical / Clinic</li>
+                            <li><i class="fas fa-check"></i> Event Management</li>
+                        </ul>
+                    </div>
+                    <!-- App Categories -->
+                    <div class="category-col">
+                        <h4><i class="fas fa-mobile-alt"></i> Apps We Build</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Chat / Messaging App</li>
+                            <li><i class="fas fa-check"></i> Finance / Wallet App</li>
+                            <li><i class="fas fa-check"></i> Online Learning App</li>
+                            <li><i class="fas fa-check"></i> Booking App (Salon / Doctor / Hotel)</li>
+                            <li><i class="fas fa-check"></i> Social Media App</li>
+                            <li><i class="fas fa-check"></i> Grocery Delivery App</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us section-padding bg-dark text-white" id="why-us">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Us?</h2>
+                <p>We deliver excellence, every single time.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item slide-up">
+                    <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+                    <h4>Fast Delivery</h4>
+                    <p>We build and ship products efficiently without compromising quality.</p>
+                </div>
+                <div class="feature-item slide-up delay-1">
+                    <div class="feature-icon"><i class="fas fa-tags"></i></div>
+                    <h4>Affordable Pricing</h4>
+                    <p>Competitive pricing for premium, agency-quality solutions.</p>
+                </div>
+                <div class="feature-item slide-up delay-2">
+                    <div class="feature-icon"><i class="fas fa-gem"></i></div>
+                    <h4>Professional Design</h4>
+                    <p>We obsess over details to make your brand stand out from the crowd.</p>
+                </div>
+                <div class="feature-item slide-up delay-3">
+                    <div class="feature-icon"><i class="fas fa-smile-beam"></i></div>
+                    <h4>Client Satisfaction</h4>
+                    <p>100% commitment to ensuring our clients get exactly what they need.</p>
+                </div>
+                <div class="feature-item slide-up delay-4">
+                    <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                    <h4>24/7 Support</h4>
+                    <p>We are always here to help you post-launch with quick assistance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Reviews -->
+    <section class="reviews section-padding bg-light" id="reviews">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Clients Say</h2>
+                <p>Real feedback from businesses just like yours</p>
+            </div>
+            <div class="reviews-container">
+                <div class="review-msg slide-up">
+                    <div class="review-header">
+                        <div class="avatar bg-gradient-1">A</div>
+                        <div class="info">
+                            <strong>Aarav S.</strong>
+                            <span>StartUp Founder</span>
+                        </div>
+                    </div>
+                    <div class="message-bubble">
+                        Absolutely stellar work! 🚀 HRS Web Solutions delivered our business website well before the
+                        deadline. The design is super modern and high-converting.
+                    </div>
+                </div>
+                <div class="review-msg slide-up delay-1">
+                    <div class="review-header">
+                        <div class="avatar bg-gradient-2">P</div>
+                        <div class="info">
+                            <strong>Priya K.</strong>
+                            <span>Boutique Owner</span>
+                        </div>
+                    </div>
+                    <div class="message-bubble">
+                        I hired them for an iOS app for my store, and the UI/UX is mind-blowing. Support is
+                        exceptionally good too. 🙌 Highly recommended!
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq section-padding" id="faq">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p>Everything you need to know about our services</p>
+            </div>
+            <div class="faq-container slide-up">
+                <div class="faq-item">
+                    <button class="faq-question">What is the typical timeline for a project? <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>A standard business website takes 1-2 weeks from design to deployment, while mobile apps or complex e-commerce platforms can take 4-8 weeks depending on the features.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Do you provide ongoing support after launch? <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>Yes! All our packages include complimentary support for the first month. We also offer affordable monthly maintenance plans to keep your digital assets secure and up-to-date.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Will my website or app be SEO friendly? <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>Absolutely. We build all our solutions with SEO best practices out of the box, including semantic HTML, optimized loading speeds, and proper meta tags structure.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What platform do you use to build websites/apps? <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>We select the tech stack based on your specific needs. From raw HTML/CSS/JS for ultra-fast landing pages to Shopify/WordPress for e-commerce, and React Native/Flutter for cross-platform apps.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Ready to Start Your Project?</h2>
+                <p>Let's turn your vision into a reality. Contact us today.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info slide-up">
+                    <h3>Contact Details</h3>
+                    <p>Feel free to reach out via phone, email, or WhatsApp. We typically reply within a few hours.</p>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+91 6390858896</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <span><a href="mailto:hrswebsolution@gmail.com"
+                                class="text-white">hrswebsolution@gmail.com</a></span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Shuklaganj Kanpur Near Poni Road</span>
+                    </div>
+                    <a href="https://wa.me/916390858896" target="_blank" class="btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                    </a>
+                </div>
+                <div class="contact-form slide-up delay-1">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Tell us about your project..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="full-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 style="font-size: 1.5rem; color: var(--primary); font-weight:700; border-bottom:0; padding-bottom:0;">HRS <span style="color:var(--white);">Web</span></h4>
+                    <p style="margin-top:-10px; margin-bottom: 20px;">Transforming ideas into high-converting digital realities. Your trusted digital partner.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/hrs_web_solutions/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="why-us.html">Why Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-phone-alt" style="margin-right: 10px; color:var(--primary);"></i> <a href="tel:+916390858896">+91 6390858896</a></li>
+                        <li><i class="fas fa-envelope" style="margin-right: 10px; color:var(--primary);"></i> <a href="mailto:hrswebsolution@gmail.com">hrswebsolution@gmail.com</a></li>
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 10px; color:var(--primary);"></i> Shuklaganj Kanpur Near Poni Road</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="year"></span> HRS Web Solutions. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Success Toast -->
+    <div id="toast" class="toast">
+        <div class="toast-icon"><i class="fas fa-check-circle"></i></div>
+        <div class="toast-message">Message sent successfully! We'll reply soon.</div>
+    </div>
+
+    <!-- JavaScript Base -->
+    <script src="script.js"></script>
+</body>
+
+</html>

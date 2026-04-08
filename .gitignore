@@ -1,0 +1,14 @@
+# Scripts
+*.py
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+
+# Git Submodules
+.git/
